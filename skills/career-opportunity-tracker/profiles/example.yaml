@@ -44,3 +44,23 @@ eligibility_policy: []
 search_scope: []
 lower_priority: []
 notion: null
+
+# Optional integrations: disabled until the user chooses accounts, scope and destination.
+# This is declarative agent configuration, not credentials or a running sync service.
+integrations:
+  timezone: null
+  state_path: null  # 비공개 상태 파일의 절대 경로; 계정/폴더/메시지/이벤트 식별자와 진행 상태
+  mail:
+    enabled: false
+    account_refs: []  # 실제 연결 목록으로 확인한 계정 참조
+    include_folder_ids: []
+    initial_lookback_days: 7
+    overlap_days: 3
+    update_application_records: false
+  calendar:
+    enabled: false
+    provider: null
+    calendar_id: null  # 이름만으로 선택하지 않고 실제 쓰기 가능 ID 확인
+    include_public_deadlines: false
+    event_types: ["interview", "test", "assignment", "result_announcement"]
+    reminder_minutes: [1440, 60]  # 예시; 기존 일정의 사용자 알림은 보존

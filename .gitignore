@@ -10,3 +10,7 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Private integration checkpoints and event mappings
+**/state/local/
+*.local.json
